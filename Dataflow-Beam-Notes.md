@@ -2,7 +2,7 @@
 * When we write to BQ, it needs to in TableRow object.
 * For custom objects use `write` method and supply the lambda for TableRow conversion in `withFormatFunction`.
 * For simple cases use `writeTableRows`
-* detailed doc [link](https://beam.apache.org/documentation/io/built-in/google-bigquery/#writing-to-bigquery)
+* detailed doc [link](https://beam.apache.org/documentation/io/built-in/google-bigquery/#writing-to-bigquery).
 
 ## Coders
 * Apache beam deals with distributing data among workers.
@@ -16,3 +16,4 @@
 * We can develop a custom coder by inheriting `CustomCoder` class and overriding `encoding` and `decoding` methods.
 * Encoding method -> For serialization, objects -> bytes of string -> output stream.
 * Decoding method -> For de-serialization, input stream -> bytes of stream -> objects. 
+* More details check this [link](https://beam.apache.org/documentation/programming-guide/#data-encoding-and-type-safety).
