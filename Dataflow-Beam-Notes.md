@@ -17,3 +17,11 @@
 * Encoding method -> For serialization, objects -> bytes of string -> output stream.
 * Decoding method -> For de-serialization, input stream -> bytes of stream -> objects. 
 * More details check this [link](https://beam.apache.org/documentation/programming-guide/#data-encoding-and-type-safety).
+
+## Serializable
+* All classes used in transformations of beam must implement serializable.
+
+## TagTuple
+* `TagTuple` is used when a transformation generates multiple outputs.
+* We tag PCollection output.
+* Later those output can be filtered based on the tag.
